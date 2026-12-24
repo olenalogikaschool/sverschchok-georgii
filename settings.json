@@ -1,0 +1,15 @@
+{
+  "server_host": "127.0.0.1",
+  "server_port": 5050,
+  "winning_score": 7,
+  "left_paddle_color": [
+    255,
+    70,
+    70
+  ],
+  "right_paddle_color": [
+    255,
+    70,
+    70
+  ]
+}
